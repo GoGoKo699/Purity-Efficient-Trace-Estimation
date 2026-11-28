@@ -1,0 +1,14 @@
+{
+  "README.md": [
+    "Run the trace estimator"
+  ],
+  "science/trace-estimator.md": [
+    "2. Algorithm",
+    "Known gates and the controlled reflection",
+    "6. Complex trace theorem and higher confidence"
+  ],
+  "science/pauli-averaging.md": [
+    "4. Coherent averaging circuit",
+    "5. Controlling the walk without a stronger oracle"
+  ]
+}
